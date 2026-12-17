@@ -1,0 +1,35 @@
+# This repository holds code only. Images, donor data and results are kept out of it.
+
+# images and image stores
+*.tif
+*.tiff
+*.zarr/
+*.ome.zarr/
+*.npz
+*.npy
+*.h5
+*.h5ad
+
+# tables and figures produced by the notebooks
+*.csv
+*.png
+*.pdf
+*.svg
+
+# project folders next to the code (in case the repository is cloned one level higher)
+Comet/
+metadata/
+config/
+results/
+processed/
+
+# executed copies of notebooks
+*_executed*.ipynb
+*_test_*.ipynb
+*_TEST*.ipynb
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
